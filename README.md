@@ -5,7 +5,7 @@
 🎓 B.Sc. in **Data Analytics & Generative AI** at Techno India University, Kolkata  
 📊 Turning data into clear, useful insights with Python, SQL and visualisation  
 🤖 Exploring Machine Learning and Generative AI through hands-on projects  
-🪖 NCC cadet — *Cadet today, officer tomorrow*  
+🪖 NCC B & C Certificate cadet — *Cadet today, officer tomorrow*  
 📚 Home tutor for Class 1–12 students (ICSE, CBSE & West Bengal Board)
 
 ## 🛠️ Skills & Tools
@@ -30,7 +30,7 @@
 
 ## 🌐 Connect with me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muse.ai/s/adarsh-mishra-portfolio-xqs6vxrxlxq9qtxm/HVNmPE0w3WDWAZP9DNIxV3Kkq2gddE75aeTlsMF2o1s)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://adarsh-6-mishra.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adarsh-mishra-969008370)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/amishra.x6)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Adarsh.x6)
